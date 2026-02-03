@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tutorial - Learn Easily</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        h1, h2, h3 { color: #333; }
+        code { background-color: #f4f4f4; padding: 2px 4px; border-radius: 4px; }
+        pre { background-color: #f4f4f4; padding: 10px; border-radius: 4px; overflow-x: auto; }
+        nav { background-color: #eee; padding: 10px; margin-bottom: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; color: #007bff; }
+        section { margin-bottom: 40px; }
+        #compiler { border: 1px solid #ccc; padding: 20px; background-color: #fafafa; }
+        textarea { width: 100%; height: 200px; font-family: monospace; }
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        #errors { margin-top: 20px; color: red; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>HTML Tutorial - Learn Easily</h1>
+        <p>This website teaches everything about HTML. It includes theories, codes, articles, and explanations in simple language.</p>
+    </header>
+
+    <nav>
+        <a href="#intro">Introduction</a>
+        <a href="#basics">Basic Tags</a>
+        <a href="#examples">Examples</a>
+        <a href="#articles">Articles</a>
+        <a href="#advanced">Advanced</a>
+        <a href="#forms">Forms</a>
+        <a href="#tables">Tables</a>
+        <a href="#semantic">Semantic HTML</a>
+        <a href="#compiler">HTML Compiler</a>
+    </nav>
+
+    <section id="intro">
+        <h2>Introduction</h2>
+        <p>HTML stands for HyperText Markup Language. It is used to create web pages. It's very easy – you use tags to format text.</p>
+        <p><strong>Theory:</strong> HTML is a markup language that tells the browser how to display the page. It starts with tags like &lt;h1&gt; and ends with &lt;/h1&gt;.</p>
+        <p><strong>Code Example:</strong></p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <p>This code creates a simple page. Save it as a .html file and open it in a browser.</p>
+    </section>
+
+    <section id="basics">
+        <h2>Basic Tags</h2>
+        <p>HTML has many tags. Here are some basic ones:</p>
+        <ul>
+            <li><strong>&lt;h1&gt; to &lt;h6&gt;:</strong> For headings. &lt;h1&gt; is the largest.</li>
+            <li><strong>&lt;p&gt;:</strong> For paragraphs.</li>
+            <li><strong>&lt;a&gt;:</strong> For links. E.g., &lt;a href="https://example.com"&gt;Link&lt;/a&gt;.</li>
+            <li><strong>&lt;img&gt;:</strong> For images. E.g., &lt;img src="image.jpg" alt="Description"&gt;.</li>
+            <li><strong>&lt;ul&gt; and &lt;li&gt;:</strong> For lists.</li>
+        </ul>
+        <p><strong>Theory:</strong> Tags define elements. Opening tag &lt;tag&gt; and closing tag &lt;/tag&gt;. Some tags like &lt;img&gt; don't need closing.</p>
+        <p><strong>Code Example:</strong></p>
+        <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;a href="https://www.google.com"&gt;Go to Google&lt;/a&gt;
+&lt;img src="https://via.placeholder.com/150" alt="Sample Image"&gt;
+&lt;ul&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    </section>
+
+    <section id="examples">
+        <h2>Examples</h2>
+        <p>Here are some full page examples.</p>
+        <h3>Example 1: Simple Page</h3>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Simple Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;p&gt;This is a simple HTML page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <h3>Example 2: Page with Form</h3>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Contact Form&lt;/h1&gt;
+    &lt;form&gt;
+        &lt;label for="name"&gt;Name:&lt;/label&gt;
+        &lt;input type="text" id="name"&gt;
+        &lt;br&gt;
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email"&gt;
+        &lt;br&gt;
+        &lt;button type="submit"&gt;Submit&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        <p><strong>Theory:</strong> Forms take user input. The &lt;input&gt; tag creates input fields.</p>
+    </section>
+
+    <section id="articles">
+        <h2>Articles</h2>
+        <article>
+            <h3>Why Learn HTML?</h3>
+            <p>HTML is the foundation of web development. If you want to build websites, start with HTML. It's easy and requires no programming.</p>
+            <p><strong>Theory:</strong> HTML creates static pages. Combine it with CSS and JS for dynamic sites.</p>
+        </article>
+        <article>
+            <h3>HTML Tools</h3>
+            <p>Use Notepad or VS Code to write code. Preview in a browser.</p>
+            <p><strong>Code Tip:</strong> Always start with &lt;!DOCTYPE html&gt;.</p>
+        </article>
+        <article>
+            <h3>Common Mistakes</h3>
+            <p>Forgetting to close tags, case sensitivity, and using semantics.</p>
+            <p><strong>Theory:</strong> Semantic HTML like &lt;header&gt;, &lt;footer&gt; helps with SEO and accessibility.</p>
+        </article>
+    </section>
+
+    <section id="advanced">
+        <h2>Advanced</h2>
+        <p>Some advanced topics.</p>
+        <h3>Media</h3>
+        <pre><code>&lt;video controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+        <p><strong>Theory:</strong> &lt;video&gt; and &lt;audio&gt; add multimedia.</p>
+        <h3>Attributes</h3>
+        <p>Tags can have attributes like id, class, style.</p>
+        <pre><code>&lt;div id="main" class="container" style="color: blue;"&gt;Content&lt;/div&gt;</code></pre>
+        <p><strong>Theory:</strong> Attributes provide extra info to elements.</p>
+    </section>
+
+    <section id="forms">
+        <h2>Forms</h2>
+        <p>Forms collect user data.</p>
+        <p><strong>Theory:</strong> Use &lt;form&gt; with inputs like text, radio, checkbox.</p>
+        <pre><code>&lt;form action="/submit" method="post"&gt;
+    &lt;input type="text" name="username" placeholder="Username"&gt;
+    &lt;input type="password" name="password"&gt;
+    &lt;input type="radio" name="gender" value="male"&gt; Male
+    &lt;input type="radio" name="gender" value="female"&gt; Female
+    &lt;input type="checkbox" name="agree"&gt; Agree to terms
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </section>
+
+    <section id="tables">
+        <h2>Tables</h2>
+        <p>Tables display data in rows and columns.</p>
+        <p><strong>Theory:</strong> &lt;table&gt; with &lt;tr&gt; (rows), &lt;th&gt; (headers), &lt;td&gt; (cells).</p>
+        <pre><code>&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;John&lt;/td&gt;
+        &lt;td&gt;25&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Jane&lt;/td&gt;
+        &lt;td&gt;30&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+    </section>
+
+    <section id="semantic">
+        <h2>Semantic HTML</h2>
+        <p>Semantic tags give meaning to content.</p>
+        <p><strong>Theory:</strong> Tags like &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;footer&gt; improve structure.</p>
+        <pre><code>&lt;header&gt;
+    &lt;h1&gt;Site Title&lt;/h1&gt;
+&lt;/header&gt;
+&lt;nav&gt;
+    &lt;a href="#home"&gt;Home&lt;/a&gt;
+&lt;/nav&gt;
+&lt;main&gt;
+    &lt;p&gt;Main content.&lt;/p&gt;
+&lt;/main&gt;
+&lt;footer&gt;
+    &lt;p&gt;Copyright&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+    </section>
+
+    <section id="compiler">
+        <h2>HTML Compiler</h2>
+        <p>Paste your HTML code below and click "Check Errors" to see potential issues (like unmatched tags or invalid elements). This is a simple validator, not a full compiler.</p>
+        <textarea id="htmlInput" placeholder="Paste your HTML code here..."></textarea>
+        <br><br>
+        <button onclick="checkErrors()">Check Errors</button>
+        <div id="errors"></div>
+    </section>
+
+    <footer>
+        <p>This tutorial is for beginners. For more, check MDN or W3Schools.</p>
+    </footer>
+
+    <script>
+        function checkErrors() {
+            const html = document.getElementById('htmlInput').value;
+            const errors = [];
+            
+            // Basic checks
+            if (!html.includes('<!DOCTYPE html>')) {
+                errors.push('Missing <!DOCTYPE html> declaration.');
+            }
+            if (!html.includes('<html>') || !html.includes('</html>')) {
+                errors.push('Missing <html> tags.');
+            }
+            if (!html.includes('<head>') || !html.includes('</head>')) {
+                errors.push('Missing <head> tags.');
+            }
+            if (!html.includes('<body>') || !html.includes('</body>')) {
+                errors.push('Missing <body> tags.');
+            }
+            
+            // Check for unmatched tags (simple regex)
+            const openTags = html.match(/<\w+/g) || [];
+            const closeTags = html.match(/<\/\w+/g) || [];
+            if (openTags.length !== closeTags.length) {
+                errors.push('Unmatched opening and closing tags.');
+            }
+            
+            // Check for invalid tags (basic list)
+            const invalidTags = ['<script>', '<style>', '<meta>']; // These are valid, but for demo
+            invalidTags.forEach(tag => {
+                if (html.includes(tag) && !html.includes(tag.replace('<', '</'))) {
+                    errors.push(`Potentially invalid or unclosed tag: ${tag}`);
+                }
+            });
+            
+            // Display errors
+            const errorDiv = document.getElementById('errors');
+            if (errors.length > 0) {
+                errorDiv.innerHTML = '<h3>Errors Found:</h3><ul>' + errors.map(e => '<li>' + e + '</li>').join('') + '</ul>';
+            } else {
+                errorDiv.innerHTML = '<h3>No errors detected!</h3><p>Your HTML looks good.</p>';
+            }
+        }
+    </script>
+</body>
+</html>
